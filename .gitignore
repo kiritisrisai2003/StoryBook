@@ -1,0 +1,48 @@
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.egg
+*.log
+
+# --- Virtual environment ---
+venv/
+env/
+.venv/
+
+# --- IDE / Editor files ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- OS-specific ---
+.DS_Store
+Thumbs.db
+
+# --- Jupyter / Streamlit caches ---
+.ipynb_checkpoints/
+.streamlit/
+cache/
+logs/
+
+# --- Environment / Secrets ---
+.env
+*.env
+.env.*
+secrets.json
+
+# --- Data / User uploads ---
+data/
+uploads/
+*.db
+*.sqlite3
+
+# --- Reports / Outputs ---
+*.pdf
+*.docx
+*.xlsx
+*.csv
